@@ -1,0 +1,7 @@
+
+The following files have been resolved:
+   org.springframework.boot:spring-boot-starter-web:jar:2.3.0.RELEASE:compile[36m -- module spring.boot.starter.web[0;1m [auto][m
+   org.springframework.boot:spring-boot-starter-data-jpa:jar:2.3.0.RELEASE:compile[36m -- module spring.boot.starter.data.jpa[0;1m [auto][m
+   com.h2database:h2:jar:1.4.200:runtime[36m -- module com.h2database[0;1m [auto][m
+   jakarta.validation:jakarta.validation-api:jar:2.0.2:compile[36m -- module java.validation[0;1m [auto][m
+
